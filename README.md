@@ -12,6 +12,21 @@ ASI по расписанию обходит большие сети (десят
 
 ---
 
+## Интерфейс
+
+Польскоязычная панель ASI на встроенных демонстрационных данных.
+
+![Обзор сети в панели Attack Surface Intelligence](docs/screenshots/overview.webp)
+
+<details>
+<summary>Посмотреть анимацию и экран изменений</summary>
+
+![Демо ASI с обзором сети, инвентарём и лентой изменений](docs/screenshots/demo.gif)
+
+![Лента изменений сетевого инвентаря в ASI](docs/screenshots/changes.webp)
+
+</details>
+
 ## Что умеет
 
 | | |
