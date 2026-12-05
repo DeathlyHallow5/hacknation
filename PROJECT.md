@@ -7,7 +7,7 @@
 
 | Документ | Что в нём |
 |---|---|
-| `docs/task3-attack-surface-intelligence.pdf` | официальное задание AGH |
+| `task3-attack-surface-intelligence.pdf` | официальное задание AGH (у организаторов, в репозиторий не входит) |
 | `docs/architecture-sketch.jpg` | исходная схема из 9 модулей |
 | `docs/ASI_Architecture_Security_Roadmap_v2.md` | полное внешнее ревью v2: реестр находок F-01…F-27, threat model, тесты T-01…T-20, roadmap |
 | `README.md` | запуск, API, демо-скрипты |
@@ -440,7 +440,7 @@ Safe paths (`/login`, `/admin`, `/version`) — только GET/HEAD, без п
 
 ## 21. Источники
 
-1. Задание AGH — `docs/task3-attack-surface-intelligence.pdf`.
+1. Задание AGH — `task3-attack-surface-intelligence.pdf` (у организаторов, в репозиторий не входит).
 2. Схема — `docs/architecture-sketch.jpg`.
 3. Внешнее ревью v2 — `docs/ASI_Architecture_Security_Roadmap_v2.md` (статическая инспекция без запуска; наши динамические проверки — §18).
 4. DefectDojo API: https://demo.defectdojo.org/api/v2/oa3/swagger-ui/ · Nmap: https://nmap.org/docs.html · SecureCodeBox: https://www.securecodebox.io/docs/getting-started/installation

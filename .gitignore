@@ -18,3 +18,9 @@ tools/nuclei-templates/
 .vs/
 __pycache__/
 .local-backups/
+
+# Claude Code / AI agent files
+.claude/
+AGENTS.md
+# raw benchmark runs stay local; history.csv is committed
+docs/benchmarks/*.json

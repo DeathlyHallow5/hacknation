@@ -1,8 +1,7 @@
 # Attack Surface Intelligence — dokumentacja techniczna
 
 > Dla administratorów, którzy wdrażają i utrzymują ASI, oraz dla programistów, którzy go rozwijają.
-> Stan na 22 listopada 2026 r. (gałąź `main`). Źródłem prawdy jest kod; co działa, a co nie — w
-> [STATUS.md](STATUS.md). Pytania klientów — w [FAQ](FAQ.md).
+> Stan na 22 listopada 2026 r. (gałąź `main`). Źródłem prawdy jest kod. Pytania klientów — w [FAQ](FAQ.md).
 
 ## Spis treści
 
@@ -654,7 +653,7 @@ API-CONTRACT.md, §8; przykłady w `frontend/public/samples/`.
 | Skala | /18 (16 382 adresy, 160 hostów, 8 portów): 1000 zapytań/s — 413 s pracy skanerów (7 min 01 s łącznie); bez limitu — 354 s (6 min 25 s); 160/160 hostów, 140/140 odcisków WWW | [BENCHMARK.md](BENCHMARK.md), `docs/benchmarks/history.csv` |
 | Optymalizacja | pre-flight na podgrupę /22: 158 s → 6 s; cały /18: ok. 56 min (prognoza) → ok. 7 min | BENCHMARK.md |
 | Hałas u celu | ok. 3 zapytania HTTP na serwer WWW + po jednym GET na ścieżkę włączonych sygnatur `path` (wbudowane: 4); 0 połączeń z internetem | [NOISE.md](NOISE.md) |
-| Bezpieczeństwo w laboratorium | zakres, limit, STOP, dostęp, sekrety, produkcja | SECURITY-LAB-2026-11-22.md |
+| Bezpieczeństwo w laboratorium | zakres, limit, STOP, dostęp, sekrety, produkcja | [deploy/SECURITY.md](../deploy/SECURITY.md) |
 | DefectDojo | 12/12 kontroli na żywo (skan → automatyczny eksport → znaleziska w DefectDojo, bez ponownego importu tych samych problemów) | [DEFECTDOJO.md](DEFECTDOJO.md) |
 
 ---
@@ -688,7 +687,6 @@ API-CONTRACT.md, §8; przykłady w `frontend/public/samples/`.
 - Skan SYN — eksperymentalny.
 - Harmonogramy cron — nieobsługiwane (dni tygodnia + okno godzinowe).
 
-Aktualna lista: [STATUS.md](STATUS.md).
 
 ---
 
@@ -699,10 +697,9 @@ Aktualna lista: [STATUS.md](STATUS.md).
 | [README.md](../README.md) | szybki start i test w laboratorium (po rosyjsku) |
 | [FAQ.md](FAQ.md) | pytania klientów |
 | [API-CONTRACT.md](API-CONTRACT.md) | kontrakt panelu i rdzenia, formaty plików, SSE |
-| [STATUS.md](STATUS.md) | co działa, co z zastrzeżeniami, czego brak |
 | [BENCHMARK.md](BENCHMARK.md), [NOISE.md](NOISE.md) | wydajność i hałas u celu |
 | [DEFECTDOJO.md](DEFECTDOJO.md) | integracja z DefectDojo |
-| [SECURITY-LAB-2026-11-22.md](SECURITY-LAB-2026-11-22.md), [deploy/SECURITY.md](../deploy/SECURITY.md) | weryfikacja bezpieczeństwa, wdrożenie, kopie, rotacja klucza |
+| [deploy/SECURITY.md](../deploy/SECURITY.md) | weryfikacja bezpieczeństwa, wdrożenie, kopie, rotacja klucza |
 | [PROJECT.md](../PROJECT.md) | specyfikacja |
 
 Licencja: GPL-3.0 (instalator narzędzi pochodzi z projektu SWOT, GPL-3.0).

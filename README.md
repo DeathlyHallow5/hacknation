@@ -46,8 +46,8 @@ flowchart LR
 
 Нужен только **Docker** (Docker Desktop на Windows/macOS или Docker Engine + Compose на Linux), ~4 ГБ RAM.
 
-**1. Настройки** — общий `.env` команды уже лежит в репозитории (пароли и ключи для локального стенда), этот шаг
-можно пропустить. Для своего стенда создайте `.env` со случайными ключами и паролями (ASI и DefectDojo):
+**1. Настройки** — создайте `.env` из `.env.example` со случайными ключами и паролями (ASI и DefectDojo).
+Сам `.env` в репозиторий не коммитится:
 
 Windows (PowerShell):
 
@@ -162,8 +162,7 @@ docker compose up -d --build
   Скриптам из `scripts/`, которым нужен API ядра на `127.0.0.1:8000`, — оверрайд
   `docker compose -f compose.yaml -f compose.api.yaml up -d` (только для разработки).
 - Шаблон для боевого развёртывания (HTTPS-прокси, секреты из файлов, образы по digest) —
-  `compose.production.yaml` и [deploy/SECURITY.md](deploy/SECURITY.md); проверка в изолированной лаборатории —
-  [docs/SECURITY-LAB-2026-11-22.md](docs/SECURITY-LAB-2026-11-22.md).
+  `compose.production.yaml` и [deploy/SECURITY.md](deploy/SECURITY.md).
 
 ## DefectDojo
 
@@ -203,11 +202,9 @@ ASI создаёт сам; находки уходят автоматическ�
 |---|---|
 | [PROJECT.md](PROJECT.md) | полная спецификация, модель угроз, правила diff |
 | [docs/API-CONTRACT.md](docs/API-CONTRACT.md) | контракт панели и ядра (`/api/v1`): эндпоинты, права, SSE, форматы, дизайн-система |
-| [docs/STATUS.md](docs/STATUS.md) | что работает и что нет |
 | [docs/BENCHMARK.md](docs/BENCHMARK.md) | производительность и рассмотренные альтернативы (RustScan, SYN, `-p-`) |
 | [docs/NOISE.md](docs/NOISE.md) | сколько трафика сканер создаёт у цели и как его сократили |
 | [docs/DEFECTDOJO.md](docs/DEFECTDOJO.md) | локальный DefectDojo, как устроен экспорт и что проверено |
-| [docs/DEMO-VIDEO.md](docs/DEMO-VIDEO.md) | сценарий демо-видео |
 | [docs/DOKUMENTACJA-TECHNICZNA.md](docs/DOKUMENTACJA-TECHNICZNA.md), [docs/FAQ.md](docs/FAQ.md) | техническая документация и FAQ (по-польски) |
 
 ## Разработка

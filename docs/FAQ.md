@@ -321,4 +321,3 @@ Uczciwie o tym, czego ASI dziś nie robi:
 - wykrywanie hostów widocznych tylko o określonych porach potrzebuje kilku dni historii i nie rozróżnia dni tygodnia;
 - skan SYN jest eksperymentalny i domyślnie wyłączony.
 
-Pełna lista: [STATUS.md](STATUS.md).
